@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title data-key="aboutTitle">О нас — ASTRA</title>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;900&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="assets/favicon.ico?v=2" type="image/x-icon">
+</head>
+<body>
+  <!-- Звёздное небо -->
+  <div class="stars"></div>
+  <div class="stars2"></div>
+  <div class="stars3"></div>
+  <!-- Хедер -->
+  <header class="site-header">
+    <div class="container">
+      <a href="index.html" class="logo logo-animated">ASTRA</a>
+      <nav class="main-nav" aria-label="Главное меню">
+        <a href="missions.html" data-key="missions">Миссии</a>
+        <a href="planets.html" data-key="planets">Планеты</a>
+        <a href="stars.html" data-key="stars">Звёзды</a>
+        <a href="gallery.html" data-key="gallery">Галерея</a>
+        <a href="about.html" data-key="about">О нас</a>
+      </nav>
+      <!-- Переключатель языков (добавлен для консистентности) -->
+      <div class="lang-switch">
+        <button id="lang-ru" data-key="langRu">RU</button>
+        <button id="lang-en" data-key="langEn">EN</button>
+      </div>
+    </div>
+  </header>
+  <!-- Контент -->
+  <main class="container page-content">
+    <h1 class="astra" data-key="aboutTitle">О проекте ASTRA</h1>
+    <p class="lead" data-key="aboutIntro">
+      ASTRA — это познавательный портал о космосе. Наша цель — сделать науку доступной и увлекательной для всех.
+    </p>
+    <div class="cards-grid">
+      <article class="card">
+        <h3 data-key="aboutMissionTitle">🌌 Миссия</h3>
+        <p data-key="aboutMissionText">
+          Делиться знаниями о Вселенной, планетах, звёздах и космических миссиях.
+        </p>
+      </article>
+      <article class="card">
+        <h3 data-key="aboutTeamTitle">👨‍🚀 Команда</h3>
+        <p data-key="aboutTeamText">
+          Проект создан энтузиастами астрономии, программистами и дизайнерами.
+        </p>
+      </article>
+      <article class="card">
+        <h3 data-key="aboutFutureTitle">🔭 Будущее</h3>
+        <p data-key="aboutFutureText">
+          Мы планируем развивать интерактивные модели, добавлять свежие статьи и новые разделы.
+        </p>
+      </article>
+    </div>
+  </main>
+  <!-- Футер -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="logo logo-sm">ASTRA</div>
+        <p class="muted" data-key="footerText">© <span id="year"></span> ASTRA</p>
+      </div>
+      <div>
+        <h4 data-key="navTitle">Навигация</h4>
+        <p>
+          <a href="index.html" data-key="home">Главная</a> ·
+          <a href="gallery.html" data-key="gallery">Галерея</a>
+        </p>
+      </div>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

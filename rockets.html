@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title data-key="artRocketTitle">Как работают ракеты — ASTRA</title>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;900&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="assets/favicon.ico?v=2" type="image/x-icon">
+</head>
+<body>
+  <div class="stars"></div>
+  <div class="stars2"></div>
+  <div class="stars3"></div>
+  <header class="site-header">
+    <div class="container">
+      <a href="index.html" class="logo logo-animated">ASTRA</a>
+      <nav class="main-nav" aria-label="Главное меню">
+        <a href="index.html" data-key="home">Главная</a>
+        <a href="missions.html" data-key="missions">Миссии</a>
+        <a href="planets.html" data-key="planets">Планеты</a>
+        <a href="stars.html" data-key="stars">Звёзды</a>
+        <a href="gallery.html" data-key="gallery">Галерея</a>
+        <a href="about.html" data-key="about">О нас</a>
+      </nav>
+      <!-- Переключатель языков (с data-key) -->
+      <div class="lang-switch">
+        <button id="lang-ru" data-key="langRu">RU</button>
+        <button id="lang-en" data-key="langEn">EN</button>
+      </div>
+    </div>
+  </header>
+  <main class="container page-content">
+    <h1 class="astra" data-key="artRocketTitle">Как работают ракеты</h1>
+    <p class="lead" data-key="artRocketText">
+      Принцип работы ракет основан на третьем законе Ньютона: для каждого действия есть равное и противоположное противодействие.
+    </p>
+    <div class="grid-2">
+      <div class="article">
+        <h2 data-key="rocketPrinciple">Основной принцип</h2>
+        <p data-key="rocketPrincipleText">
+          Ракета выбрасывает газы с высокой скоростью через сопло двигателя. В ответ возникает сила тяги, которая движет ракету вперёд.
+        </p>
+        <h2 data-key="rocketStages">Этапы запуска</h2>
+        <ul>
+          <li data-key="rocketStage1">🚀 Взлёт — работает первая ступень, поднимая ракету в верхние слои атмосферы.</li>
+          <li data-key="rocketStage2">🛰️ Отделение ступеней — отработавшие части сбрасываются для уменьшения веса.</li>
+          <li data-key="rocketStage3">🌌 Орбита — включается последняя ступень или двигатель спутника.</li>
+        </ul>
+        <h2 data-key="rocketTech">Современные технологии</h2>
+        <p data-key="rocketTechText">
+          Сегодня компании вроде SpaceX создают многоразовые ступени, что делает космос доступнее.
+        </p>
+      </div>
+      <aside>
+        <img src="./assets/rock11.jpg" alt="Запуск ракеты" data-key="altRocket" style="width:100%; border-radius:12px;">
+      </aside>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="logo logo-sm">ASTRA</div>
+        <p class="muted" data-key="footerText">© <span id="year"></span> ASTRA — космический познавательный портал</p>
+      </div>
+      <div>
+        <h4 data-key="navTitle">Навигация</h4>
+        <p>
+          <a href="index.html" data-key="home">Главная</a> ·
+          <a href="gallery.html" data-key="gallery">Галерея</a>
+        </p>
+      </div>
+      <div>
+        <h4 data-key="contacts">Контакты</h4>
+        <p class="muted" data-key="contactEmail">hello@astra.com</p>
+      </div>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

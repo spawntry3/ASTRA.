@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title data-key="starsTitle">Тайны ближайших звёзд — ASTRA</title>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;900&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="assets/favicon.ico?v=2" type="image/x-icon">
+</head>
+<body>
+  <div class="stars"></div>
+  <div class="stars2"></div>
+  <div class="stars3"></div>
+  <header class="site-header">
+    <div class="container">
+      <a href="index.html" class="logo logo-animated">ASTRA</a>
+      <nav class="main-nav" aria-label="Главное меню">
+        <a href="index.html" data-key="home">Главная</a>
+        <a href="missions.html" data-key="missions">Миссии</a>
+        <a href="planets.html" data-key="planets">Планеты</a>
+        <a href="stars.html" data-key="stars">Звёзды</a>
+        <a href="gallery.html" data-key="gallery">Галерея</a>
+        <a href="about.html" data-key="about">О нас</a>
+      </nav>
+      <!-- кнопки переключения языка (с data-key) -->
+      <div class="lang-switch">
+        <button id="lang-ru" data-key="langRu">RU</button>
+        <button id="lang-en" data-key="langEn">EN</button>
+      </div>
+    </div>
+  </header>
+  <main class="container page-content">
+    <h1 class="astra" data-key="starsHeading">Тайны ближайших звёзд</h1>
+    <p class="lead" data-key="starsIntro">
+      Наши ближайшие звёздные соседи хранят немало загадок. Некоторые из них удивляют даже учёных.
+    </p>
+    <div class="grid-2">
+      <div class="article">
+        <h2 data-key="starsProximaTitle">Проксима Центавра</h2>
+        <p data-key="starsProximaText">
+          Эта красная звезда — ближайшая к нам после Солнца. У неё есть планета в зоне обитаемости.
+        </p>
+        <h2 data-key="starsAlphaTitle">Альфа Центавра</h2>
+        <p data-key="starsAlphaText">
+          Система из трёх звёзд, возможно, похожа на нашу. Она считается перспективной целью для межзвёздных миссий.
+        </p>
+        <h2 data-key="starsFutureTitle">Будущие открытия</h2>
+        <p data-key="starsFutureText">
+          Новые телескопы, такие как <strong>James Webb</strong>, помогут изучить атмосферы планет у ближайших звёзд.
+        </p>
+      </div>
+      <aside>
+        <img src="./assets/mysterystaaaaars.jpg" alt="Звёздное скопление" data-key="altStarCluster" style="width:100%; border-radius:12px;">
+      </aside>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="logo logo-sm">ASTRA</div>
+        <p class="muted" data-key="footerText">© <span id="year"></span> ASTRA — космический познавательный портал</p>
+      </div>
+      <div>
+        <h4 data-key="navTitle">Навигация</h4>
+        <p>
+          <a href="index.html" data-key="home">Главная</a> ·
+          <a href="gallery.html" data-key="gallery">Галерея</a>
+        </p>
+      </div>
+      <div>
+        <h4 data-key="contacts">Контакты</h4>
+        <p class="muted" data-key="contactEmail">hello@astra.com</p>
+      </div>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title data-key="title">Космический Портал — Главная</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;900&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="assets/favicon.ico?v=2" type="image/x-icon">
+  <link rel="icon" href="assets/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="assets/favicon.png">
+</head>
+<body>
+  <div class="stars" aria-hidden="true"></div>
+  <div class="stars2" aria-hidden="true"></div>
+  <div class="stars3" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <div class="container header-flex">
+      <!-- Логотип -->
+      <a href="index.html" class="logo logo-animated">ASTRA</a>
+
+      <!-- Бургер -->
+      <button class="burger" id="burger-btn" aria-label="Открыть меню">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <!-- Навигация -->
+      <nav class="main-nav" id="main-nav" aria-label="Главное меню">
+        <a href="missions.html" data-key="missions">Миссии</a>
+        <a href="planets.html" data-key="planets">Планеты</a>
+        <a href="stars.html" data-key="stars">Звёзды</a>
+        <a href="gallery.html" data-key="gallery">Галерея</a>
+        <a href="about.html" data-key="about">О нас</a>
+      </nav>
+
+      <!-- Переключатель языков -->
+      <div class="lang-switch">
+        <button id="lang-ru">RU</button>
+        <button id="lang-en">EN</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <h1 data-key="heroTitle">Исследуй космос — открой Вселенную</h1>
+          <p class="lead" data-key="heroText">
+            Актуальные миссии, глубокие справки о планетах и звёздах, уникальные изображения и интерактивы — всё в одном месте.
+          </p>
+          <div class="hero-cta">
+            <a class="btn primary" href="missions.html" data-key="ctaMissions">Узнать о миссиях</a>
+            <a class="btn ghost" href="gallery.html" data-key="ctaGallery">Перейти в галерею</a>
+          </div>
+
+          <ul class="features">
+            <li data-key="feat1">🔭 Подробные статьи</li>
+            <li data-key="feat2">🛰️ Интерактивные миссии</li>
+            <li data-key="feat3">📷 Большая фототека</li>
+          </ul>
+        </div>
+
+        <aside class="hero-panel">
+          <div class="panel-card">
+            <h3 data-key="recMission">Рекомендуемая миссия</h3>
+            <p class="muted small" data-key="recMissionDesc">Artemis II — пилотируемый полёт вокруг Луны (демо-страница)</p>
+            <img class="panel-img" src="./assets/Artemis.jpg" alt="Миссия" loading="lazy">
+            <a class="btn primary block" href="missions.html" data-key="recMissionBtn">Подробно</a>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="content container">
+      <h2 data-key="latestArticles">Последние статьи</h2>
+      <div class="cards-grid">
+        <article class="card">
+          <h3 data-key="artRocketTitle">Как работают ракеты</h3>
+          <p data-key="artRocketText">Краткий разбор принципов работы современных двигателей и посадки ступеней.</p>
+          <a href="rockets.html" class="link" data-key="readMore">Читать</a>
+        </article>
+
+        <article class="card">
+          <h3 data-key="artMarsTitle">Жизнь на Марсе — миф или реальность?</h3>
+          <p data-key="artMarsText">Сводка самых перспективных исследований — от метана до водяного льда.</p>
+          <a href="mars-life.html" class="link" data-key="readMore">Читать</a>
+        </article>
+
+        <article class="card">
+          <h3 data-key="artStarsTitle">Тайны ближайших звёзд</h3>
+          <p data-key="artStarsText">Что мы знаем про ближайшие системы и как их изучают учёные.</p>
+          <a href="stars-mystery.html" class="link" data-key="readMore">Читать</a>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div class="logo logo-sm">ASTRA</div>
+        <p class="muted" data-key="footerText">© <span id="year"></span> ASTRAL — космический познавательный портал</p>
+      </div>
+      <div class="footer-nav">
+        <h4 data-key="navTitle">Навигация</h4>
+        <nav>
+          <a href="missions.html" data-key="missions">Миссии</a>
+          <a href="planets.html" data-key="planets">Планеты</a>
+          <a href="stars.html" data-key="stars">Звёзды</a>
+        </nav>
+      </div>
+      <div class="footer-contact">
+        <h4 data-key="contacts">Контакты</h4>
+        <p class="muted">hello@astra.com</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

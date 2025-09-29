@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title data-key="universeTitle">Космос — ASTRA</title>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;900&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="assets/favicon.ico?v=2" type="image/x-icon">
+</head>
+<body>
+  <!-- Звёздный фон -->
+  <div class="stars"></div>
+  <div class="stars2"></div>
+  <div class="stars3"></div>
+  <!-- Хедер -->
+  <header class="site-header">
+    <div class="container">
+      <a href="index.html" class="logo logo-animated">ASTRA</a>
+      <nav class="main-nav" aria-label="Главное меню">
+        <a href="index.html" data-key="home">Главная</a>
+        <a href="missions.html" data-key="missions">Миссии</a>
+        <a href="planets.html" data-key="planets">Планеты</a>
+        <a href="stars.html" data-key="stars">Звёзды</a>
+        <a href="gallery.html" data-key="gallery">Галерея</a>
+        <a href="about.html" data-key="about">О нас</a>
+      </nav>
+      <!-- Переключатель языков -->
+      <div class="lang-switch">
+        <button id="lang-ru" data-key="langRu">RU</button>
+        <button id="lang-en" data-key="langEn">EN</button>
+      </div>
+    </div>
+  </header>
+  <!-- Контент -->
+  <main class="container page-content">
+    <h1 class="astra" data-key="universeTitle">Космос</h1>
+    <p class="lead" data-key="universeIntro">
+      Космос — это бескрайнее пространство, содержащее миллиарды галактик, звёзд и планет.
+      Он вдохновляет человечество на открытия и исследования.
+    </p>
+    <section class="slider">
+      <button class="prev" data-key="prevBtn">⟨</button>
+      <div class="slides">
+        <img src="assets/universe1.jpg" alt="Космос 1" data-key="altUniverse1" loading="lazy">
+        <img src="assets/universe2.jpg" alt="Космос 2" data-key="altUniverse2" loading="lazy">
+      </div>
+      <button class="next" data-key="nextBtn">⟩</button>
+    </section>
+  </main>
+  <!-- Футер -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="logo logo-sm">ASTRA</div>
+        <p class="muted" data-key="footerText">© <span id="year"></span> ASTRA — космический познавательный портал</p>
+      </div>
+      <div>
+        <h4 data-key="navTitle">Навигация</h4>
+        <p>
+          <a href="index.html" data-key="home">Главная</a> · 
+          <a href="gallery.html" data-key="gallery">Галерея</a>
+        </p>
+      </div>
+      <div>
+        <h4 data-key="contacts">Контакты</h4>
+        <p class="muted" data-key="contactEmail">hello@astra.com</p>
+      </div>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

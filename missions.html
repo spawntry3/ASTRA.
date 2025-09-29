@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title data-key="missionsTitle">Миссии — ASTRA</title>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;900&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="assets/favicon.ico?v=2" type="image/x-icon">
+</head>
+<body>
+  <div class="stars" aria-hidden="true"></div>
+  <div class="stars2" aria-hidden="true"></div>
+  <div class="stars3" aria-hidden="true"></div>
+  <header class="site-header">
+    <div class="container">
+      <a href="index.html" class="logo logo-animated">ASTRA</a>
+      <nav class="main-nav" aria-label="Главное меню">
+        <a href="index.html" data-key="home">Главная</a>
+        <a href="missions.html" data-key="missions">Миссии</a>
+        <a href="planets.html" data-key="planets">Планеты</a>
+        <a href="stars.html" data-key="stars">Звёзды</a>
+        <a href="gallery.html" data-key="gallery">Галерея</a>
+        <a href="about.html" data-key="about">О нас</a>
+      </nav>
+      <!-- Переключатель языков (с data-key) -->
+      <div class="lang-switch">
+        <button id="lang-ru" data-key="langRu">RU</button>
+        <button id="lang-en" data-key="langEn">EN</button>
+      </div>
+    </div>
+  </header>
+  <main class="container page-content">
+    <div class="grid-2">
+      <div class="article">
+        <h1 data-key="missionsTitle">Современные космические миссии</h1>
+        <p class="lead" data-key="missionsIntro">За последние десятилетия человечество отправило ряд успешных миссий к Луне, Марсу и за её пределы. Ниже — обширный обзор ключевых проектов, их цели и технологические вызовы.</p>
+        <h2 data-key="missionsHistory">Краткая история</h2>
+        <p>Первый шаг — запуск спутников, затем пилотируемые полёты, посадки на Луну и исследования Марса. Современные миссии фокусируются на долговременном пребывании на Луне (программы Artemis), поиске воды на Марсе и создании прототипов межпланетных двигателей.</p>
+        <h2 data-key="missionsTech">Технические решения</h2>
+        <p>Ракетные двигатели, термозащита, автономные посадочные модули и робототехника — ключевые области. Современный тренд — повторное использование ступеней, снижение стоимости доступа в космос и развитие зелёных топливных технологий.</p>
+      </div>
+      <aside class="aside-slider">
+        <div class="slider">
+          <button class="prev" data-key="prevBtn">⟨</button>
+          <div class="slides">
+            <img src="./assets/apollo.jpg" alt="Apollo — Лунная миссия" data-key="altApollo" loading="lazy">
+            <img src="./assets/mars.jpg" alt="Марс — Curiosity Rover" data-key="altMarsRover" loading="lazy">
+            <img src="./assets/jupiter.jpg" alt="Юпитер — Juno Mission" data-key="altJuno" loading="lazy">
+            <img src="./assets/rocket.jpg" alt="Запуск ракеты" data-key="altRocket" loading="lazy">
+            <img src="./assets/shatl.jpg" alt="Космический шаттл" data-key="altShuttle" loading="lazy">
+          </div>
+          <button class="next" data-key="nextBtn">⟩</button>
+        </div>
+        <p class="muted small" data-key="missionsGallery">Перелистывай фото — знакомься с этапами миссий</p>
+      </aside>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="logo logo-sm">ASTRA</div>
+        <p class="muted" data-key="footerText">© <span id="year"></span> ASTRA — космический познавательный портал</p>
+      </div>
+      <div>
+        <h4 data-key="navTitle">Навигация</h4>
+        <p>
+          <a href="index.html" data-key="home">Главная</a> ·
+          <a href="gallery.html" data-key="gallery">Галерея</a>
+        </p>
+      </div>
+      <div>
+        <h4 data-key="contacts">Контакты</h4>
+        <p class="muted" data-key="contactEmail">hello@astra.com</p>
+      </div>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title data-key="starsTitle">Звёзды — ASTRA</title>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;900&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="assets/favicon.ico?v=2" type="image/x-icon">
+</head>
+<body>
+  <!-- Звёздный фон -->
+  <div class="stars"></div>
+  <div class="stars2"></div>
+  <div class="stars3"></div>
+  <!-- Хедер -->
+  <header class="site-header">
+    <div class="container">
+      <a href="index.html" class="logo logo-animated">ASTRA</a>
+      <nav class="main-nav" aria-label="Главное меню">
+        <a href="index.html" data-key="home">Главная</a>
+        <a href="missions.html" data-key="missions">Миссии</a>
+        <a href="planets.html" data-key="planets">Планеты</a>
+        <a href="stars.html" data-key="stars">Звёзды</a>
+        <a href="gallery.html" data-key="gallery">Галерея</a>
+        <a href="about.html" data-key="about">О нас</a>
+      </nav>
+      <!-- Переключатель языков (с data-key) -->
+      <div class="lang-switch">
+        <button id="lang-ru" data-key="langRu">RU</button>
+        <button id="lang-en" data-key="langEn">EN</button>
+      </div>
+    </div>
+  </header>
+  <!-- Контент -->
+  <main class="container page-content">
+    <div class="grid-2">
+      <div class="article">
+        <h1 class="astra" data-key="starsTitle">Звёзды</h1>
+        <p class="lead" data-key="starsIntro">
+          Звёзды — это гигантские светящиеся шары плазмы.
+          Они рождаются в туманностях, живут миллиарды лет и дарят свет планетам вокруг себя.
+        </p>
+        <h2 data-key="starsLife">Жизненный цикл</h2>
+        <p data-key="starsLifeText">
+          Звёзды проходят несколько стадий: от образования в газовых облаках до превращения
+          в белого карлика, нейтронную звезду или чёрную дыру.
+        </p>
+        <h2 data-key="starsTypes">Типы звёзд</h2>
+        <ul class="features">
+          <li data-key="redDwarfs">Красные карлики</li>
+          <li data-key="yellowStars">Жёлтые звёзды (как наше Солнце)</li>
+          <li data-key="blueGiants">Синие гиганты</li>
+          <li data-key="neutronStars">Нейтронные звёзды</li>
+          <li data-key="supernovae">Сверхновые</li>
+        </ul>
+      </div>
+      <aside class="aside-slider">
+        <div class="slider">
+          <button class="prev" data-key="prevBtn">⟨</button>
+          <div class="slides">
+            <img src="./assets/fog.jpg" alt="Туманность и звёзды" data-key="altNebula" loading="lazy">
+            <img src="./assets/yellow.jpg" alt="Жёлтые звёзды" data-key="altYellowStars" loading="lazy">
+            <img src="./assets/star1.jpg" alt="Звёздное скопление" data-key="altStarCluster" loading="lazy">
+            <img src="./assets/star2.jpg" alt="Сверхновая" data-key="altSupernova" loading="lazy">
+          </div>
+          <button class="next" data-key="nextBtn">⟩</button>
+        </div>
+        <p class="muted small" data-key="starsGallery">Листай фото — смотри разные стадии жизни звёзд</p>
+      </aside>
+    </div>
+  </main>
+  <!-- Футер -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="logo logo-sm">ASTRA</div>
+        <p class="muted" data-key="footerText">© <span id="year"></span> ASTRA — космический познавательный портал</p>
+      </div>
+      <div>
+        <h4 data-key="navTitle">Навигация</h4>
+        <p>
+          <a href="index.html" data-key="home">Главная</a> · 
+          <a href="gallery.html" data-key="gallery">Галерея</a>
+        </p>
+      </div>
+      <div>
+        <h4 data-key="contacts">Контакты</h4>
+        <p class="muted" data-key="contactEmail">hello@astra.com</p>
+      </div>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

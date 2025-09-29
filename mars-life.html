@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title data-key="marsTitle">Жизнь на Марсе — ASTRA</title>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;900&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="assets/favicon.ico?v=2" type="image/x-icon">
+</head>
+<body>
+  <div class="stars" aria-hidden="true"></div>
+  <div class="stars2" aria-hidden="true"></div>
+  <div class="stars3" aria-hidden="true"></div>
+  <header class="site-header">
+    <div class="container">
+      <a href="index.html" class="logo logo-animated">ASTRA</a>
+      <nav class="main-nav" aria-label="Главное меню">
+        <a href="index.html" data-key="home">Главная</a>
+        <a href="missions.html" data-key="missions">Миссии</a>
+        <a href="planets.html" data-key="planets">Планеты</a>
+        <a href="stars.html" data-key="stars">Звёзды</a>
+        <a href="gallery.html" data-key="gallery">Галерея</a>
+        <a href="about.html" data-key="about">О нас</a>
+      </nav>
+      <!-- Переключатель языков (с data-key) -->
+      <div class="lang-switch">
+        <button id="lang-ru" data-key="langRu">RU</button>
+        <button id="lang-en" data-key="langEn">EN</button>
+      </div>
+    </div>
+  </header>
+  <main class="container page-content">
+    <h1 class="astra" data-key="marsHeading">Жизнь на Марсе — миф или реальность?</h1>
+    <p class="lead" data-key="marsIntro">Марс давно привлекает внимание как возможный дом для будущего человечества. Но есть ли там жизнь?</p>
+    <div class="grid-2">
+      <div class="article">
+        <h2 data-key="marsWaterTitle">Признаки воды</h2>
+        <p data-key="marsWaterText">Космические аппараты нашли следы воды в виде льда и солевых рек. Вода — ключ к существованию жизни.</p>
+        <h2 data-key="marsAtmosphereTitle">Атмосфера</h2>
+        <p data-key="marsAtmosphereText">Она очень разрежена и не удерживает тепло. Средняя температура — около −60°C.</p>
+        <h2 data-key="marsResearchTitle">Исследования</h2>
+        <p data-key="marsResearchText">Роботы <strong>Curiosity</strong> и <strong>Perseverance</strong> ищут следы микробной жизни в грунте.</p>
+      </div>
+      <aside>
+        <img src="./assets/marslife.jpg" alt="Марс" data-key="altMars" style="width:100%; border-radius:12px;">
+      </aside>
+    </div>
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div class="logo logo-sm">ASTRA</div>
+        <p class="muted" data-key="footerText">© <span id="year"></span> ASTRA — космический познавательный портал</p>
+      </div>
+      <div class="footer-nav">
+        <h4 data-key="navTitle">Навигация</h4>
+        <nav>
+          <a href="missions.html" data-key="missions">Миссии</a>
+          <a href="planets.html" data-key="planets">Планеты</a>
+          <a href="stars.html" data-key="stars">Звёзды</a>
+        </nav>
+      </div>
+      <div class="footer-contact">
+        <h4 data-key="contacts">Контакты</h4>
+        <p class="muted" data-key="contactEmail">hello@astra.com</p>
+      </div>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

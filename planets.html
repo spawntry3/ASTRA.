@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title data-key="planetsTitle">Планеты — ASTRA</title>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;900&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="assets/favicon.ico?v=2" type="image/x-icon">
+  <style>
+    .card img {
+      width: 100%;
+      height: 160px;
+      object-fit: cover;
+      border-radius: 8px;
+      margin-bottom: 10px;
+    }
+  </style>
+</head>
+<body>
+  <!-- Звёздное небо -->
+  <div class="stars"></div>
+  <div class="stars2"></div>
+  <div class="stars3"></div>
+  <!-- Хедер -->
+  <header class="site-header">
+    <div class="container">
+      <a href="index.html" class="logo logo-animated">ASTRA</a>
+      <nav class="main-nav" aria-label="Главное меню">
+        <a href="index.html" data-key="home">Главная</a>
+        <a href="missions.html" data-key="missions">Миссии</a>
+        <a href="planets.html" data-key="planets">Планеты</a>
+        <a href="stars.html" data-key="stars">Звёзды</a>
+        <a href="gallery.html" data-key="gallery">Галерея</a>
+        <a href="about.html" data-key="about">О нас</a>
+      </nav>
+      <!-- Переключатель языков (с data-key) -->
+      <div class="lang-switch">
+        <button id="lang-ru" data-key="langRu">RU</button>
+        <button id="lang-en" data-key="langEn">EN</button>
+      </div>
+    </div>
+  </header>
+  <!-- Контент -->
+  <main class="container page-content">
+    <h1 class="astra" data-key="planetsTitle">Планеты</h1>
+    <p class="lead" data-key="planetsIntro">Познакомьтесь с планетами Солнечной системы и их особенностями.</p>
+    <div class="cards-grid">
+      <article class="card">
+        <img src="./assets/planet1.jpg" alt="Меркурий" data-key="altMercury">
+        <h3 data-key="mercuryTitle">Меркурий</h3>
+        <p data-key="mercuryText">Ближайшая к Солнцу планета, отличающаяся резкими перепадами температур.</p>
+      </article>
+      <article class="card">
+        <img src="./assets/planet2.jpg" alt="Венера" data-key="altVenus">
+        <h3 data-key="venusTitle">Венера</h3>
+        <p data-key="venusText">«Сестра» Земли, окутанная плотной атмосферой и облаками серной кислоты.</p>
+      </article>
+      <article class="card">
+        <img src="./assets/planet3.jpg" alt="Земля" data-key="altEarth">
+        <h3 data-key="earthTitle">Земля</h3>
+        <p data-key="earthText">Наш дом — уникальная планета с жизнью, океанами и биосферой.</p>
+      </article>
+      <article class="card">
+        <img src="./assets/planet4.jpg" alt="Марс" data-key="altMars">
+        <h3 data-key="marsTitle">Марс</h3>
+        <p data-key="marsText">Красная планета — объект активных исследований и будущих колонизаций.</p>
+      </article>
+      <article class="card">
+        <img src="./assets/planet5.jpg" alt="Юпитер" data-key="altJupiter">
+        <h3 data-key="jupiterTitle">Юпитер</h3>
+        <p data-key="jupiterText">Гигант с мощными штормами и десятками спутников, включая Европу и Ио.</p>
+      </article>
+      <article class="card">
+        <img src="./assets/planet6.jpg" alt="Сатурн" data-key="altSaturn">
+        <h3 data-key="saturnTitle">Сатурн</h3>
+        <p data-key="saturnText">Известен своими кольцами, состоящими из льда и пыли.</p>
+      </article>
+      <article class="card">
+        <img src="./assets/planet7.jpg" alt="Уран" data-key="altUranus">
+        <h3 data-key="uranusTitle">Уран</h3>
+        <p data-key="uranusText">Планета-гигант с уникальным наклоном оси и ледяной атмосферой.</p>
+      </article>
+      <article class="card">
+        <img src="./assets/planet8.jpg" alt="Нептун" data-key="altNeptune">
+        <h3 data-key="neptuneTitle">Нептун</h3>
+        <p data-key="neptuneText">Дальняя ледяная планета, известная своими сильными ветрами и голубым цветом.</p>
+      </article>
+    </div>
+  </main>
+  <!-- Футер -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <div class="logo logo-sm">ASTRA</div>
+        <p class="muted" data-key="footerText">© <span id="year"></span> ASTRA — космический познавательный портал</p>
+      </div>
+      <div>
+        <h4 data-key="navTitle">Навигация</h4>
+        <p>
+          <a href="index.html" data-key="home">Главная</a> ·
+          <a href="gallery.html" data-key="gallery">Галерея</a>
+        </p>
+      </div>
+      <div>
+        <h4 data-key="contacts">Контакты</h4>
+        <p class="muted" data-key="contactEmail">hello@astra.com</p>
+      </div>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
